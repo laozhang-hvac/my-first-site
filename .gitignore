@@ -1,0 +1,19 @@
+# 系统与编辑器垃圾文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+*~
+
+# 临时备份（发布备份放临时目录，不进仓库）
+*_bak/
+*.bak
+
+# 依赖与运行时
+node_modules/
+__pycache__/
+*.pyc
+
+# WorkBuddy 项目数据
+.workbuddy/

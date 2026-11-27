@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>净化空调技术专栏 - 老张的中央空调系统节能之家</title>
+  <style>
+    :root {
+      --主色: #16a34a;
+      --背景色: #f5f7fa;
+      --卡片色: #ffffff;
+      --文字色: #1f2937;
+      --次要色: #6b7280;
+      --线色: #e5e7eb;
+    }
+    body.dark {
+      --背景色: #111827;
+      --卡片色: #1f2937;
+      --文字色: #e5e7eb;
+      --次要色: #9ca3af;
+      --线色: #374151;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Microsoft YaHei", sans-serif;
+      background: var(--背景色);
+      color: var(--文字色);
+      line-height: 1.7;
+      transition: background 0.3s, color 0.3s;
+    }
+    header {
+      background: var(--卡片色);
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 14px 24px; box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+      position: sticky; top: 0; z-index: 9; flex-wrap: wrap; gap: 10px;
+    }
+    header .logo { font-weight: bold; color: var(--主色); font-size: 18px; }
+    header a, header button {
+      border: 1px solid var(--主色); background: transparent; color: var(--主色);
+      padding: 6px 14px; border-radius: 8px; cursor: pointer; font-size: 14px;
+      text-decoration: none;
+    }
+    header a:hover, header button:hover { background: var(--主色); color: #fff; }
+    .hero { text-align: center; padding: 48px 20px 24px; }
+    .hero h1 { font-size: 30px; margin-bottom: 10px; color: var(--主色); }
+    .hero p { color: var(--次要色); font-size: 15px; max-width: 720px; margin: 0 auto; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+    section { margin-bottom: 36px; }
+    h2 { font-size: 21px; color: var(--主色); margin: 32px 0 14px; padding-left: 12px; border-left: 4px solid var(--主色); }
+    h3 { font-size: 17px; margin: 18px 0 8px; }
+    p { margin-bottom: 10px; }
+    .card {
+      background: var(--卡片色); border-radius: 14px; padding: 22px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06); margin-bottom: 16px;
+    }
+    .card p, .card li { font-size: 14px; color: var(--次要色); }
+    ul { padding-left: 22px; margin: 8px 0; }
+    li { margin-bottom: 6px; font-size: 14px; color: var(--次要色); }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13px; }
+    th, td { border: 1px solid var(--线色); padding: 8px 10px; text-align: left; }
+    th { background: var(--主色); color: #fff; }
+    td { color: var(--次要色); }
+    .tip { background: var(--卡片色); border-left: 4px solid #f59e0b; border-radius: 8px; padding: 14px 18px; margin: 14px 0; font-size: 14px; }
+    .tip b { color: var(--文字色); }
+    .tag { display: inline-block; font-size: 12px; color: var(--主色); border: 1px solid var(--主色); border-radius: 4px; padding: 1px 8px; margin-right: 8px; }
+    footer { text-align: center; padding: 30px; font-size: 13px; color: var(--次要色); }
+    @media(max-width:600px){ .hero h1{font-size:24px;} table{font-size:12px;} }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🧑‍💻 老张的中央空调系统节能之家</div>
+  <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+    <a href="index.html">🏠 首页</a>
+    <a href="hvac-plan.html">📖 维保方案</a>
+    <a href="maglev.html">🌀 磁悬浮</a>
+    <button id="darkBtn">🌙 暗黑模式</button>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>净化空调技术专栏</h1>
+  <p>医药 GMP · 医疗洁净手术部 · 洁净环境智控节能 —— 净化空调不是舒适空调，是污染控制系统。核心是控粒子、控微生物、控压差、控气流、控温湿度，每项都要可验证、可监测、可追溯。</p>
+</div>
+
+<div class="wrap">
+
+  <section>
+    <h2>一、净化空调与普通空调的四个区别</h2>
+    <div class="card">
+      <table>
+        <tr><th>维度</th><th>净化空调</th><th>普通舒适空调</th></tr>
+        <tr><td>过滤</td><td>初效+中效+高效三级，末端HEPA对≥0.3μm效率99.97%以上</td><td>一般仅初效</td></tr>
+        <tr><td>气流组织</td><td>单向流/非单向流，换气次数高（万级≥25次/h）</td><td>乱流，换气次数低</td></tr>
+        <tr><td>压差</td><td>区域间维持5~15Pa梯度，防污染倒灌</td><td>基本不控</td></tr>
+        <tr><td>验证</td><td>需确认/再确认、第三方CMA检测、全程记录</td><td>一般无</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>二、医院洁净手术部：级别与参数</h2>
+    <div class="card">
+      <p><span class="tag">现行</span>依据 GB 50333《医院洁净手术部建筑技术标准》（局部修订版 2026-11-01 起实施）。</p>
+      <table>
+        <tr><th>等级</th><th>洁净度</th><th>温度</th><th>湿度</th><th>最小换气</th><th>工作区风速</th></tr>
+        <tr><td>Ⅰ级（百级）</td><td>ISO 5级</td><td>21~25℃</td><td>30~60%</td><td>—</td><td>0.20~0.25 m/s</td></tr>
+        <tr><td>Ⅱ级（千级）</td><td>ISO 6级</td><td>21~25℃</td><td>30~60%</td><td>30次/h</td><td>—</td></tr>
+        <tr><td>Ⅲ级（万级）</td><td>ISO 7级</td><td>21~25℃</td><td>30~60%</td><td>25次/h</td><td>—</td></tr>
+        <tr><td>Ⅳ级（十万级）</td><td>ISO 8级</td><td>21~27℃</td><td>—</td><td>20次/h</td><td>—</td></tr>
+      </table>
+      <div class="tip"><b>压差红线：</b>洁净手术部对相邻相通房间最小静压差 5Pa；洁净区对非洁净区≥10Pa；负压隔离病房对邻室 ≤-5Pa。压力梯度须持续保持、每日记录核查。</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>三、过滤器分级管理（WS/T 368-2025）</h2>
+    <div class="card">
+      <table>
+        <tr><th>类型</th><th>安装位置</th><th>检查/清洁</th><th>更换周期</th></tr>
+        <tr><td>初效 G4</td><td>机组进风段</td><td>每周检查、每月清洁</td><td>1~2个月</td></tr>
+        <tr><td>中效 F8</td><td>机组中段</td><td>每周检查</td><td>3~6个月</td></tr>
+        <tr><td>亚高效 F9/H10</td><td>送风管路中段</td><td>每半年检查</td><td>1年</td></tr>
+        <tr><td>高效 H13/H14</td><td>末端送风口</td><td>每年检查</td><td>2~3年（阻力达初阻力2倍即换）</td></tr>
+      </table>
+      <ul>
+        <li>高效过滤器新装或更换后必须做 DOP/PAO 检漏，重点查边框密封。</li>
+        <li>更换依据以<b>终阻力</b>为准，严禁只凭时间判断；换下过滤器按医疗废物处置。</li>
+        <li>新风入口过滤器每 7 天清洗消毒，回风口每 2 天清洁。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>四、维保与检测周期表</h2>
+    <div class="card">
+      <table>
+        <tr><th>周期</th><th>过滤器</th><th>空调机组</th><th>检测验证</th></tr>
+        <tr><td>每日</td><td>—</td><td>运行参数记录</td><td>温湿度/压差记录</td></tr>
+        <tr><td>每周</td><td>回风口清洗、初效检查</td><td>皮带/软连接检查</td><td>—</td></tr>
+        <tr><td>每月</td><td>初效更换</td><td>电机/电气/加湿器检查</td><td>沉降菌检测</td></tr>
+        <tr><td>每季度</td><td>中效更换</td><td>表冷器清洗</td><td>浮游菌检测</td></tr>
+        <tr><td>每半年</td><td>亚高效检查</td><td>风量/换气次数</td><td>尘埃粒子检测</td></tr>
+        <tr><td>每年</td><td>亚高效更换、高效检查</td><td>全面保养、传感器校准</td><td>第三方CMA检测+高效检漏</td></tr>
+      </table>
+      <div class="tip"><b>三分建、七分养：</b>过滤器轻微堵塞时风量变化不明显，但能耗已升高；若继续放任，会破坏气流组织、损伤风机、洁净度失守。抽检不合格时隐患往往已长期存在——预防性维保比坏了再修省钱得多。</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>五、医药 GMP 洁净车间要点</h2>
+    <div class="card">
+      <ul>
+        <li><b>洁净分级：</b>A/B/C/D 四级。A级高风险操作区单向流，风速 0.36~0.54 m/s；B级为A级背景；C/D级乱流送风。</li>
+        <li><b>压差：</b>洁净区与非洁净区、不同级别之间≥10Pa；产尘/有害物质操作区相对负压。</li>
+        <li><b>温湿度：</b>A/B/C级 20~24℃、RH 45~60%；D级 18~26℃、RH 45~65%（GB 50457-2019）。</li>
+        <li><b>验证链：</b>URS → DQ → IQ → OQ → PQ，顺序不可跳；洁净区确认含过滤器检漏、风量风速、压差、气流流型、悬浮粒子双粒径、微生物、温湿度、密闭性、自净时间等。</li>
+        <li><b>EU GMP Annex 1：</b>2024-08-25 全面适用，风险导向，强调 CCS 污染控制策略、静态与动态双状态、持续监测与数据完整性。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>六、智控与节能前沿</h2>
+    <div class="card">
+      <ul>
+        <li><b>医院能耗结构：</b>空调占医院建筑能耗 45%，机房占空调能耗 65%，主机占机房能耗 78%。</li>
+        <li><b>四管制/六管制热泵：</b>一台机组集成制冷/制热/热回收，替代两套系统，节能 50% 以上；四管制可满足手术室与病房同时供冷供热。</li>
+        <li><b>自然冷却 + 热回收：</b>过渡季利用天然冷源可省 30%~41%；冷凝废热回收做生活热水，某三甲医院全年节能率 42.1%。</li>
+        <li><b>EC 直流变频风机：</b>效率远超 IE4 标准，比传统 AC 风机节能 40%~75%，无碳刷寿命超 8 万小时。</li>
+        <li><b>平疫结合：</b>恒压差变新风量系统 10~100% 可调，一键切换恒正压/恒负压/全新风直流。</li>
+        <li><b>AI 智控：</b>多参数融合算法（温/湿/PM2.5/CO₂/TVOC）动态优化，远程监控+故障诊断使故障响应缩短 80%；数字孪生正在成为洁净室全生命周期管理的新高地。</li>
+      </ul>
+      <div class="tip"><b>核心逻辑：</b>洁净室 24 小时满负荷运行是巨大浪费。通过风险导向的 CCS 加动态监测，在换班、清洁、夜间空档安全降低换气次数与风机转速——守住无菌边界的同时大幅节能，这是推"智慧运维"最有说服力的技术逻辑。</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>七、常用标准速查</h2>
+    <div class="card">
+      <ul>
+        <li>GB 50333《医院洁净手术部建筑技术标准》（2026-11-01 实施）</li>
+        <li>WS/T 368-2025《医院空气净化管理规范》（替代 2012 版）</li>
+        <li>GB 50457-2019《医药工业洁净厂房设计标准》</li>
+        <li>GB 50591-2010《洁净室施工及验收规范》</li>
+        <li>ISO 14644 系列 / GB/T 25915 系列（洁净室分级与检测）</li>
+        <li>EU GMP Annex 1（无菌药品，2024-08-25 全面适用）</li>
+      </ul>
+    </div>
+  </section>
+
+</div>
+
+<footer>© 2026 老张的中央空调系统节能之家 · 净化空调技术专栏 · 内容为通用技术科普，具体项目以现行规范与现场验证为准</footer>
+
+<script>
+  const btn = document.getElementById('darkBtn');
+  btn.addEventListener('click', function () {
+    document.body.classList.toggle('dark');
+    btn.textContent = document.body.classList.contains('dark') ? '☀️ 明亮模式' : '🌙 暗黑模式';
+  });
+</script>
+</body>
+</html>
